@@ -1,0 +1,16 @@
+\begin{tabular}{lrll}
+\toprule
+Scheme & Bits & Basis & TTP \\
+\midrule
+EEFDA [26], packed (best case) & 2048 & one ciphertext, $D$ slots & No \\
+EEFDA [26], native ($D$ encryptions) & 20480 & upper bound & No \\
+DUDA [27], packed (best case) & 4608 & one ciphertext, $D$ slots & Yes \\
+DUDA [27], native ($D$ encryptions) & 46080 & upper bound & Yes \\
+MD-EDA [25] & 1248 & multidimensional by design & Yes \\
+Ming et al. [18], as published & 704 & 160-bit curve & Yes \\
+Ming et al. [18], at 256-bit & 1112 & re-sized to our curve & Yes \\
+Zuo et al. [5], encryption phase & 2144 & 512-bit pairing group & No \\
+Proposed, as specified ($e_i$ sent) & 3232 & two aggregators, measured & No \\
+Proposed, $e_i$ recomputed & 2720 & two aggregators, measured & No \\
+\bottomrule
+\end{tabular}

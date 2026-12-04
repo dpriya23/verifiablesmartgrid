@@ -1,0 +1,7 @@
+# Python 3.12 recommended
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+psutil>=5.9        
+coincurve>=21.0    # libsecp256k1
+gmpy2>=2.2         

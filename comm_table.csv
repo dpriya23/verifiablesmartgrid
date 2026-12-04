@@ -1,0 +1,11 @@
+scheme,bits,basis,ttp
+"EEFDA, native (D encryptions)",20480,extrapolated by D (reviewer-flagged),No
+"EEFDA, packed (best case)",2048,"our variant: 1 ciphertext, D slots",No
+"DUDA, native (D encryptions)",46080,extrapolated by D (reviewer-flagged),Yes
+"DUDA, packed (best case)",4608,"our variant: 1 ciphertext, D slots",Yes
+MD-EDA [25],1248,"published, genuinely multidimensional",Yes
+"Ming et al. [18], as published",704,160-bit curve (~80-bit security),Yes
+"Ming et al. [18], at 256-bit",1112,re-sized by us: 3|G|+|Zq|+|ID|,Yes
+"Zuo et al. [5], encryption phase",2144,published (512-bit pairing),No
+"Ours, as submitted",3232,measured: 2 x (2|G|+4|Zq|+|ID|),No
+"Ours, optimised (no redundant e)",2720,measured: 2 x (2|G|+3|Zq|+|ID|),No
